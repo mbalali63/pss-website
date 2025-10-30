@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>پایش صنعت سناباد | Payesh Sanat Sanabad</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700&family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --navy: #003366; --blue: #0081c9; --sky: #00BFFF; }
+    body { font-family: 'Vazirmatn', sans-serif; }
+    .en { font-family: 'Inter', sans-serif; }
+    .rtl { direction: rtl; }
+    .ltr { direction: ltr; }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <!-- Header -->
+  <header class="fixed top-0 w-full bg-white/95 backdrop-blur-md shadow-lg z-50 rtl">
+    <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="#" class="text-2xl font-bold text-navy">PSS</a> <!-- Logo Here -->
+      <ul class="hidden md:flex space-x-6 rtl:space-x-reverse">
+        <li><a href="#home" class="hover:text-blue transition">خانه / Home</a></li>
+        <li><a href="#about" class="hover:text-blue transition">درباره ما / About</a></li>
+        <li><a href="#products" class="hover:text-blue transition">محصولات / Products</a></li>
+        <li><a href="#projects" class="hover:text-blue transition">پروژه‌ها / Projects</a></li>
+        <li><a href="#blog" class="hover:text-blue transition">بلاگ / Blog</a></li>
+        <li><a href="#contact" class="hover:text-blue transition">تماس / Contact</a></li>
+      </ul>
+      <button id="langToggle" class="bg-blue text-white px-4 py-2 rounded-lg font-medium">EN</button>
+      <button class="md:hidden text-blue">☰</button>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="min-h-screen bg-gradient-to-b from-navy to-blue flex items-center text-white pt-20">
+    <div class="container mx-auto px-6 text-center">
+      <h1 class="text-5xl md:text-7xl font-bold mb-8 opacity-0 animate-fadeIn">پایش صنعت سناباد<br><span class="text-sky">Payesh Sanat Sanabad</span></h1>
+      <p class="text-xl md:text-2xl mb-12 opacity-0 animate-fadeIn delay-200">**پیشرو در تولید پمپ‌های سانتریفیوژ صنعتی**<br>Leading Manufacturer of Industrial Centrifugal Pumps</p>
+      <div class="space-x-4 opacity-0 animate-fadeIn delay-400">
+        <a href="#products" class="bg-sky text-navy px-8 py-4 rounded-full font-bold text-lg hover:bg-white transition">مشاهده محصولات / View Products</a>
+        <a href="#contact" class="border-2 border-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-navy transition">تماس بگیرید / Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-32 bg-white">
+    <div class="container mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center text-navy mb-20">درباره ما / About Us</h2>
+      <div class="grid md:grid-cols-3 gap-12 text-center">
+        <div class="p-8 bg-blue/10 rounded-2xl">
+          <div class="w-20 h-20 bg-blue rounded-full mx-auto mb-6"></div>
+          <h3 class="text-2xl font-bold mb-4">20+ سال تجربه</h3>
+          <p>تولیدکننده برتر پمپ‌های صنعتی</p>
+        </div>
+        <!-- Repeat for 2 more: Custom, Export -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="py-32 bg-gray-100">
+    <div class="container mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center text-navy mb-20">محصولات / Products</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Product Card 1 -->
+        <div class="bg-white rounded-2xl shadow-xl overflow-hidden hover:scale-105 transition">
+          <img src="https://via.placeholder.com/400x300/003366/ffffff?text=Pump+1" alt="پمپ سانتریفیوژ" class="w-full h-64 object-cover">
+          <div class="p-8">
+            <h3 class="text-2xl font-bold mb-4">پمپ سانتریفیوژ مدل A</h3>
+            <p>مشخصات فنی...</p>
+            <a href="#" class="mt-6 block bg-blue text-white py-3 rounded-xl text-center font-bold">جزئیات / Details</a>
+          </div>
+        </div>
+        <!-- Add 5 more -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-32 bg-white">
+    <!-- Similar Grid -->
+  </section>
+
+  <!-- Blog -->
+  <section id="blog" class="py-32 bg-gray-100">
+    <!-- Cards -->
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-32 bg-navy text-white">
+    <div class="container mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-20">تماس با ما / Contact Us</h2>
+      <div class="max-w-2xl mx-auto">
+        <form action="https://formspree.io/f/YOUR-ID" method="POST" class="space-y-6">
+          <input type="text" placeholder="نام / Name" class="w-full p-4 rounded-xl text-gray-800">
+          <input type="email" placeholder="ایمیل / Email" class="w-full p-4 rounded-xl text-gray-800">
+          <textarea placeholder="پیام / Message" rows="5" class="w-full p-4 rounded-xl text-gray-800"></textarea>
+          <button type="submit" class="w-full bg-sky text-navy py-4 rounded-xl font-bold text-xl">ارسال / Send</button>
+        </form>
+      </div>
+      <div class="text-center mt-16 space-y-4">
+        <p>تلفن: 021-12345678 | WhatsApp</p>
+        <p>تهران، سناباد</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-12">
+    <div class="container mx-auto px-6 text-center">
+      <p>&copy; 1404 پایش صنعت سناباد. تمامی حقوق محفوظ است.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Language Toggle MAGIC
+    const toggle = document.getElementById('langToggle');
+    document.body.classList.add('rtl');
+    let isEn = false;
+    toggle.addEventListener('click', () => {
+      isEn = !isEn;
+      document.documentElement.dir = isEn ? 'ltr' : 'rtl';
+      document.body.classList.toggle('rtl', !isEn);
+      document.body.classList.toggle('ltr', isEn);
+      document.body.classList.toggle('en', isEn);
+      toggle.textContent = isEn ? 'فارسی' : 'EN';
+      // Swap all text - Add your translations here!
+    });
+
+    // Animations
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.style.opacity = 1;
+      });
+    });
+    document.querySelectorAll('[class*="animate"]').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
